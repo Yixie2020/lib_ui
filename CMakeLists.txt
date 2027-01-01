@@ -36,6 +36,10 @@ PRIVATE
     fonts/fonts.qrc
     qt_conf/win.qrc
 
+    ayu/ayu_material_switch.cpp
+    ayu/ayu_material_switch.h
+    ayu/ayu_switch_painter.cpp
+    ayu/ayu_switch_painter.h
     ayu/ayu_ui_settings.cpp
     ayu/ayu_ui_settings.h
 

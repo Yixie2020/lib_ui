@@ -926,11 +926,12 @@ void PopupMenu::showStarted() {
 		// Same as in showPrepared(): show() can end with this menu gone.
 		const auto weak = base::make_weak(this);
 		show();
-		if (!weak) {
-			return;
+		if (weak) {
+			startShowAnimation();
 		}
-		startShowAnimation();
-		Integration::Instance().preparePopupMenu(this);
+		if (weak) {
+			Integration::Instance().preparePopupMenu(this);
+		}
 		return;
 	} else if (!_hiding) {
 		return;

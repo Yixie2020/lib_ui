@@ -23,13 +23,13 @@
 #include <glib.h>
 #endif // __has_include(<glib.h>)
 
+#ifdef Q_OS_WIN
+#include <windows.h>
+#endif // Q_OS_WIN
 
 // AyuGram includes
 #include "ayu/ayu_ui_settings.h"
 
-#ifdef Q_OS_WIN
-#include <windows.h>
-#endif // Q_OS_WIN
 
 void style_InitFontsResource() {
 #ifdef Q_OS_MACOS // Use resources from the .app bundle on macOS.
